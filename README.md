@@ -11,7 +11,7 @@
 [![Latest release](https://img.shields.io/badge/release-v0.1.2-blue.svg)](https://github.com/wpallstars/seoprocustom/releases)
 
 [![Requires WordPress](https://img.shields.io/badge/WordPress-6.2%2B-21759B.svg?logo=wordpress)](readme.txt)
-[![Tested up to](https://img.shields.io/badge/tested%20up%20to-7.1-21759B.svg?logo=wordpress)](readme.txt)
+[![Tested up to](https://img.shields.io/badge/tested%20up%20to-7.2-21759B.svg?logo=wordpress)](readme.txt)
 [![Requires PHP](https://img.shields.io/badge/PHP-7.4%2B-777BB4.svg?logo=php)](readme.txt)
 [![Lines of code](docs/metrics/badges/loc.svg)](docs/metrics/repo-metrics.md)
 [![Dependencies](docs/metrics/badges/dependencies.svg)](docs/metrics/repo-metrics.md)
@@ -183,6 +183,7 @@ SEO Pro Custom shares the starter's settings screen, Read Me tab, multisite sett
 
 ### Unreleased
 
+- Development files only, no change to the plugin's behaviour: Tested up to is 7.2, so the Plugin Check step in CI passes again (GH#67).
 - Developers: core files synced from WP Plugin Starter at f8f5393: the CI and release workflows pin actions/setup-node v7.2.0. No change to the plugin's behaviour (GH#64).
 - Developers: core files synced from WP Plugin Starter at 1fdf99f: the Scorecard and SonarCloud workflows pin codeql-action upload-sarif v4.39.5 and sonarqube-scan-action v8.5.1. No change to the plugin's behaviour (GH#55).
 - Developers: core files synced from WP Plugin Starter at 7d210b8: `DEVELOPMENT.md` and `CONTRIBUTING.md` say to fill in the pull request template, marking each checklist item done or n/a with the reason for any n/a, and `DEVELOPMENT.md` says what a dependency or workflow-only pull request records. No change to the plugin's behaviour (GH#53).

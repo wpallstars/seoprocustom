@@ -3,7 +3,7 @@ Contributors: wpallstars
 Donate link: https://buymeacoffee.com/marcusquinn
 Tags: customization, custom code, developer, template, wpallstars
 Requires at least: 6.2
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 0.1.2
 License: GPLv3 or later
