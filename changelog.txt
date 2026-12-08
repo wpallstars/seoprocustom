@@ -3,6 +3,7 @@
 Every change to SEO Pro Custom. readme.txt lists the latest version in short.
 
 = Unreleased =
+* Developers: core files synced from WP Plugin Starter at f8f5393: the CI and release workflows pin actions/setup-node v7.2.0. No change to the plugin's behaviour; the version is unchanged (GH#64).
 * Developers: core files synced from WP Plugin Starter at 1fdf99f: the Scorecard and SonarCloud workflows pin codeql-action upload-sarif v4.39.5 and sonarqube-scan-action v8.5.1. No change to the plugin's behaviour; the version is unchanged (GH#55).
 * Developers: core files synced from WP Plugin Starter at 7d210b8: DEVELOPMENT.md and CONTRIBUTING.md say to fill in the pull request template, marking each checklist item done or n/a with the reason for any n/a, and DEVELOPMENT.md says what a dependency or workflow-only pull request records. No change to the plugin's behaviour; the version is unchanged (GH#53).
 * Developers: core files synced from WP Plugin Starter at 7363e11: the Starter sync workflow retries a gh call up to 3 times with backoff on a transient GitHub API error, and RELEASING.md's deployment step uses the list's 3-space indent throughout. No change to the plugin's behaviour; the version is unchanged (GH#50).
