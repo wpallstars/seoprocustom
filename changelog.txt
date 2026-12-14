@@ -3,6 +3,7 @@
 Every change to SEO Pro Custom. readme.txt lists the latest version in short.
 
 = Unreleased =
+* Developers: core files synced from WP Plugin Starter at 8ffc06b: scripts/deploy-sites.sh reads the `Version:` header of a `--zip` build the way the plugin's version is read, and RELEASING.md no longer suggests reusing the shop-release zip. No change to the plugin's behaviour; the version is unchanged (GH#69).
 * Development files only, no change to the plugin's behaviour: Tested up to is 7.2, so the Plugin Check step in CI passes again (GH#67).
 * Developers: core files synced from WP Plugin Starter at f8f5393: the CI and release workflows pin actions/setup-node v7.2.0. No change to the plugin's behaviour; the version is unchanged (GH#64).
 * Developers: core files synced from WP Plugin Starter at 1fdf99f: the Scorecard and SonarCloud workflows pin codeql-action upload-sarif v4.39.5 and sonarqube-scan-action v8.5.1. No change to the plugin's behaviour; the version is unchanged (GH#55).
