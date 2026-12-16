@@ -183,6 +183,7 @@ SEO Pro Custom shares the starter's settings screen, Read Me tab, multisite sett
 
 ### Unreleased
 
+- Developers: core files synced from WP Plugin Starter at 05e6c82: the admin theme class, scripts/deploy-sites.sh, scripts/preflight-release.sh and sonar-project.properties match the starter. No change to the plugin's behaviour; the version is unchanged (GH#78).
 - Developers: core files synced from WP Plugin Starter at 8ffc06b: scripts/deploy-sites.sh reads the `Version:` header of a `--zip` build the way the plugin's version is read, and RELEASING.md no longer suggests reusing the shop-release zip. No change to the plugin's behaviour; the version is unchanged (GH#69).
 - Development files only, no change to the plugin's behaviour: Tested up to is 7.2, so the Plugin Check step in CI passes again (GH#67).
 - Developers: core files synced from WP Plugin Starter at f8f5393: the CI and release workflows pin actions/setup-node v7.2.0. No change to the plugin's behaviour (GH#64).
