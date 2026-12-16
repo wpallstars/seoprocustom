@@ -28,11 +28,3 @@ parameters:
 			identifier: function.impossibleType
 			message: '#array_key_exists\(\) with mixed and array\{\}#'
 			path: includes/class-seoprocustom-settings.php
-		# phpstan-wordpress 2.0.5 with the 7.2 stubs reads get_user_meta()'s
-		# result as list<mixed>|false and user IDs as int<1, max>. The shared
-		# admin theme code is correct (it guards falsy rows and runs for a
-		# signed-in user); fix upstream in the starter, then drop these.
-		-
-			identifier: argument.type
-			path: admin/includes/class-admin-theme.php
-			count: 2
